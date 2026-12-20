@@ -14,6 +14,14 @@ assert "\n" not in TEXT
 REVIEW_GATE = 140
 assert len(TEXT) < REVIEW_GATE
 
+# Second revision, same morning: keep the fire-alarm confidence
+# and the betrayal timing, because a review blurb needs one image
+# the reader can hear. Six o'clock sharp is that image, and the
+# five stars make the complaint sound grateful, which is funnier
+# than anger. Nothing else in the line earns its characters.
+WORDS = TEXT.split()
+assert 15 <= len(WORDS) <= 30
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
