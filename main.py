@@ -7,6 +7,13 @@ TEXT = 'Five stars: it wakes me with the confidence of a fire alarm and the timi
 assert len(TEXT) + 1 <= 140
 assert "\n" not in TEXT
 
+# Revision note, 20 December: the review stays under 140 characters
+# because a snooze-button blurb has no room for a second sentence.
+# The betrayal lands at 6:00 sharp, which is the whole joke: the
+# clock is punctual, loyal to the schedule, and loyal to nobody.
+REVIEW_GATE = 140
+assert len(TEXT) < REVIEW_GATE
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
